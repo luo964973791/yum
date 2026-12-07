@@ -36,6 +36,7 @@ EOF
 
 #第二种方法：只下载最新版本的，如果没有网络的服务器上面安装过老版本,而这条命令下载的是最新版本的yum源,这些源拿到没有网络的服务器上面有可能会有冲突
 yum install lrzsz --downloadonly --downloaddir=/root/rpm
+yumdownloader --urls compat-openssl10   #显示下载链接
 ```
 
 
